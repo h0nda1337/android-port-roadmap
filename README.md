@@ -8,17 +8,16 @@ A personal roadmap for future Android ROM porting and customization projects. Th
 
 | Codename | Target device | Target model | Target ROM | Status |
 | --- | --- | --- | --- | --- |
-| `bluerose` | OPPO Reno5 Lite | CPH2205 | One UI 7 | Planned |
+| `bloodrose` | OPPO Reno5 Lite | CPH2205 | One UI 7 | Planned |
 | `purplerose` | Samsung Galaxy A05 | SM-A055M | ColorOS | Planned |
 | `depression` | OPPO Reno5 Lite | CPH2205 | HyperOS | Planned |
-| `bloodrose` | Motorola Moto G20 | Moto G20 | Nothing OS — Red Edition | Planned |
+| TBD | Motorola Moto G20 | Moto G20 | Nothing OS — Red Edition | Planned |
 | `unloved` | OPPO Reno5 Lite | CPH2205 | PixelOS | Planned |
 
 ## Project concepts
 
-### BlueRose (`bluerose`)
-- Goal: explore a One UI 7 port to the OPPO Reno5 Lite.
-- Concept: a blue rose as the project's visual identity.
+### BloodRose (`bloodrose`)
+- Goal: explore a One UI 7 port to the OPPO Reno5 Lite (CPH2205).
 - Hardware platform: MediaTek Helio P95.
 
 ### PurpleRose (`purplerose`)
@@ -30,7 +29,7 @@ A personal roadmap for future Android ROM porting and customization projects. Th
 - Goal: explore a HyperOS port to the OPPO Reno5 Lite.
 - Target version and customization scope: to be determined.
 
-### BloodRose (`bloodrose`)
+### Nothing OS — Red Edition (codename TBD)
 - Goal: explore a modified Nothing OS port to the Motorola Moto G20 (Unisoc T700).
 - Confirmed visual direction: black and red.
 - Optional design ideas: crimson accents, dot-matrix rose boot animation, monochrome icons, and matching widgets.
