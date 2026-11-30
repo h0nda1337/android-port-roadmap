@@ -1,14 +1,15 @@
 # Android Port Roadmap
 
-A personal roadmap for future Android ROM porting and customization projects. This repository is a planning catalog, not a distribution of ROMs or an announcement of completed ports.
+A personal roadmap for future Android ROM porting and customization projects. This repository tracks project concepts and early investigation, not a distribution of ROMs or an announcement of completed ports.
 
-> **Status: Planned / Future Projects.** No builds, working hardware support, release dates, or completed ports are claimed here. Technical feasibility remains to be evaluated for each project.
+> **Status: Planning / Early Investigation.** No builds, working hardware support, release dates, or completed ports are claimed here. Technical feasibility remains to be evaluated for each project.
 
 ## Project catalog
 
 | Codename | Target device | Target model | Target ROM | Status |
 | --- | --- | --- | --- | --- |
-| `bloodrose` | OPPO Reno5 Lite | CPH2205 | One UI 7 | Planned |
+| `bluerose` | OPPO Reno5 Lite | CPH2205 | One UI 7 | Planned |
+| `bloodrose` | OPPO Reno5 Lite | CPH2205 | Motorola stock OS (local donor firmware) | Investigating |
 | `purplerose` | Samsung Galaxy A05 | SM-A055M | ColorOS | Planned |
 | `depression` | OPPO Reno5 Lite | CPH2205 | HyperOS | Planned |
 | TBD | Motorola Moto G20 | Moto G20 | Nothing OS — Red Edition | Planned |
@@ -16,9 +17,17 @@ A personal roadmap for future Android ROM porting and customization projects. Th
 
 ## Project concepts
 
-### BloodRose (`bloodrose`)
-- Goal: explore a One UI 7 port to the OPPO Reno5 Lite (CPH2205).
+### BlueRose (`bluerose`)
+- Goal: explore a One UI 7 port to the OPPO Reno5 Lite.
+- Concept: a blue rose as the project's visual identity.
 - Hardware platform: MediaTek Helio P95.
+
+### BloodRose (`bloodrose`)
+- Goal: investigate a port of the Motorola operating system from the locally available donor firmware to the OPPO Reno5 Lite (CPH2205).
+- Scope: this is a separate project from BlueRose / One UI. Previous One UI experiments may remain in the OPPO recovery partition.
+- Test constraint: preserve the installed ColorOS normal boot; use the recovery partition for experiments only after identifying the OPPO and checking its layout.
+- Recovery policy: do not automatically restore the original recovery after each test; restoration will be handled later by the device owner.
+- Current status: donor firmware inspection; no successful port or device test is claimed.
 
 ### PurpleRose (`purplerose`)
 - Goal: explore a ColorOS port to the Samsung Galaxy A05.
